@@ -1,0 +1,7 @@
+{
+    "name": "mycompany/myproject",
+    "description": "A sample project using PHPMailer",
+    "require": {
+        "phpmailer/phpmailer": "^6.9"
+    }
+}

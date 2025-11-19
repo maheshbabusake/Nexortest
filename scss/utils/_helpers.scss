@@ -1,0 +1,60 @@
+.section-space {
+    padding: 80px 0;
+}
+
+.section-bottom-space {
+    padding-bottom: 80px;
+}
+
+.bg-light {
+    background-color: #FAFAFA !important;
+}
+
+.relative {
+    position: relative;
+}
+
+.mb-60 {
+    margin-bottom: 60px;
+}
+
+.text-underline {
+    text-decoration: underline;
+}
+
+.pad-1 {
+    padding: 0 3px;
+}
+
+.bg-light-1 {
+    background-color: #FFFBFE;
+}
+
+.bt-0 {
+    border-top: 0;
+}
+
+.bb-0 {
+    border-bottom: 0;
+}
+
+.bl-0 {
+    border-left: 0;
+}
+
+.br-0 {
+    border-right: 0;
+}
+
+.p-static {
+    position: static;
+}
+
+@include media-breakpoint-down(md) {
+    .section-space {
+        padding: 40px 0;
+    }
+    .section-bottom-space {
+        padding-bottom: 40px;
+    }
+}

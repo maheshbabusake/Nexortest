@@ -1,0 +1,37 @@
+.contact-form {
+    .form-control {
+        color: #000;
+        border-radius: 0;
+        border: none;
+        border-bottom: 1px solid #7A838B;
+        padding: 0;
+        transition: all .3s ease;
+        line-height: 1;
+        background: transparent;
+        &:focus {
+            box-shadow: none;
+            padding: 16px 16px 8px 16px;
+            border-color: $primary;
+        }
+    }
+    label {
+        margin-bottom: 8px;
+        font-weight: 300;
+    }
+    .form-group {
+        margin-bottom: 40px;
+    }
+    .requirement-input {
+        min-height: 75px;
+        &:focus {
+            padding: inherit;
+        }
+    }
+    .select-input {
+        padding-right: 24px;
+        padding-bottom: 4px;
+        &:focus {
+            padding: inherit;
+        }
+    }
+}

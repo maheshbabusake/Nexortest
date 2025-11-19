@@ -1,0 +1,228 @@
+.banner {
+    background: url('../images/emc-bg.png');
+    min-height: 450px;
+    background-size: cover !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-position: right;
+    text-align: left;
+    position: relative;
+    .overlay {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        width: 100%;
+        background-color: #021121b0;
+        z-index: 0;
+    }
+    .title {
+        font-size: 40px;
+        color: #fff;
+        font-weight: 600;
+        font-size: 48px;
+        margin-top: 40px;
+        margin-bottom: 20px;
+    }
+}
+
+.air-banner {
+    background: url('../images/industries/ind-bg.jpg');
+}
+
+.ind-banner {
+    background: url('../images/banner/Industries Page.jpg');
+}
+
+.blog-banner {
+    background: url('../images/banner/Blog Page.jpg');
+}
+
+.cont-banner {
+    background: url('../images/banner/Contact Us Page.jpg');
+}
+
+.overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: #00000038;
+    z-index: 1;
+    top: 0;
+}
+
+.banner-content {
+    position: absolute;
+    top: calc(50% - 160px);
+    width: 100%;
+    z-index: 2;
+}
+
+.blog {
+    background: $primary;
+}
+
+.highlight-text {
+    background: linear-gradient(115deg, rgba(47, 233, 177, 1) 0%, rgba(38, 193, 205, 1) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.highlights {
+    &-wrap {
+        position: absolute;
+        bottom: -60px;
+        width: 100%;
+        z-index: 3;
+    }
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 24px #00000007;
+    padding: 40px;
+    &-list {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-right: 1px solid #0000001e;
+        i {
+            font-size: 48px;
+            color: $primary;
+            margin-right: 24px;
+        }
+        h3 {
+            color: #000;
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 0;
+            line-height: 1.3;
+        }
+        h5 {
+            color: #000;
+            font-size: 18px;
+            font-weight: 300;
+            margin-bottom: 0;
+        }
+    }
+}
+
+.h-banner {
+    height: 100vh;
+    position: relative;
+}
+
+.tagline {
+    font-weight: 500;
+    display: block;
+    font-size: 32px;
+}
+
+.banner-bottom-text {
+    font-size: 18px;
+    color: #fff;
+    margin-bottom: 24px;
+}
+
+.home-banner {
+    background: url('../images/banner/Website Banner.jpg');
+    min-height: 100vh;
+    background-position: center;
+    h5 {
+        color: #FFF;
+        font-size: 36px;
+        font-weight: 400;
+        line-height: 1.2;
+    }
+    .title {
+        font-weight: 300;
+        font-size: 48px;
+        line-height: 1.3;
+        margin-bottom: 20px;
+        span {
+            color: $secondary;
+            font-weight: 600;
+        }
+    }
+}
+
+.slick-track {
+    height: 100vh;
+    overflow: hidden;
+}
+
+.emc-banner {
+    background: url('../images/banner/EMC Testing.jpg');
+    background-position: center;
+}
+
+.et-banner {
+    background: url('../images/banner/Environmental Page.jpg');
+    background-position: center;
+}
+
+@include media-breakpoint-down(md) {
+    .banner {
+        background-position: center !important;
+        min-height: 350px;
+        text-align: center;
+        // margin-top: 61px;
+        .title {
+            margin-bottom: 32px;
+            font-size: 32px;
+        }
+    }
+    .home-banner {
+        min-height: 450px;
+        .title {
+            font-size: 22px;
+            line-height: 1.2;
+        }
+        .short-title {
+            font-size: 14px;
+        }
+        img {
+            max-height: 100px;
+        }
+        h5 {
+            font-size: 24px;
+        }
+    }
+    .slick-slide img {
+        height: 60vh;
+        width: auto !important;
+    }
+    .sliding {
+        height: 100vh;
+    }
+    .banner-content {
+        top: 15%;
+        .title {
+            font-size: 20px;
+            line-height: 1.5;
+        }
+    }
+    .certified {
+        flex-wrap: wrap;
+        justify-content: start;
+        img {
+            height: 50px;
+        }
+    }
+    .highlights-wrap {
+        position: relative;
+        bottom: 0;
+    }
+    .h-banner .overlay {
+        height: 60%;
+    }
+    .highlights-list {
+        justify-content: start;
+        border-right: none;
+        margin-bottom: 24px;
+    }
+    .highlights {
+        padding: 20px 60px;
+    }
+    .slick-track {
+        height: 60vh;
+    }
+}

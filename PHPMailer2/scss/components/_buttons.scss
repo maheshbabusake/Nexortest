@@ -1,0 +1,41 @@
+.btn {
+    border-radius: 50px;
+    border: 2px solid transparent;
+}
+
+.btn-primary {
+    transition: all 0.3s ease-in;
+}
+
+.btn-outline-primary:hover {
+    color: #fff;
+}
+
+.custom-btn {
+    background: rgb(47, 233, 177);
+    background: linear-gradient(115deg, rgba(47, 233, 177, 1) 0%, rgba(38, 193, 205, 1) 100%);
+    // background: radial-gradient(circle, rgba(122, 103, 241, 1) 0%, rgba(32, 181, 188, 1) 100%);
+    color: #fff;
+    border-color: transparent;
+    font-weight: 500;
+    &:hover,
+    &:focus,
+    &:active {
+        background-color: $primary !important;
+        color: #fff !important;
+        border-color: transparent !important;
+        box-shadow: 0 0 0 0.2rem rgba(35, 185, 148, 0.5) !important;
+    }
+}
+
+.text-link {
+    color: $primary;
+    font-weight: 500;
+}
+
+@include media-breakpoint-down(md) {
+    .btn {
+        font-size: 16px;
+        letter-spacing: 1px;
+    }
+}
